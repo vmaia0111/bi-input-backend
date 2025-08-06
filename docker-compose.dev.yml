@@ -1,0 +1,7 @@
+services:
+  api:
+    volumes:
+      - .:/app           # bind-mount p/ hot-reload (se usar nodemon)
+    command: ["npm", "run", "dev"]   # seu script com nodemon
+    environment:
+      - NODE_ENV=development

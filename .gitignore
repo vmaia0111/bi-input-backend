@@ -1,0 +1,10 @@
+# não comite arquivos .env
+.env*
+# não comite a pasta node_modules
+node_modules/
+# não comite arquivos de log
+*.log
+# não comite arquivos de cache
+.cache/
+# não comite arquivos de configuração do editor
+.vscode/
